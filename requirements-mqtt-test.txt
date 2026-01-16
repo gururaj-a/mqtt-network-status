@@ -1,0 +1,17 @@
+# Python requirements for MQTT endurance testing
+# No additional packages needed - uses only standard library
+
+# System requirements (install via package manager):
+# - mosquitto-clients (provides mosquitto_sub command)
+#
+# Ubuntu/Debian:
+#   sudo apt-get install mosquitto-clients
+#
+# macOS:
+#   brew install mosquitto
+#
+# RHEL/CentOS:
+#   sudo yum install mosquitto
+
+# Optional: If you want to use paho-mqtt instead of mosquitto_sub
+# paho-mqtt>=1.6.1
